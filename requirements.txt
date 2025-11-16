@@ -1,0 +1,13 @@
+# Deployment Requirements for Attendance System
+gradio==5.49.1
+opencv-contrib-python==4.12.0.88
+deepface==0.0.95
+tensorflow==2.20.0
+numpy==2.2.1
+pandas==2.2.3
+pillow==11.1.0
+pymongo==4.15.4
+python-dotenv==1.2.1
+openpyxl==3.1.5
+yagmail==0.15.293
+werkzeug==3.1.3
